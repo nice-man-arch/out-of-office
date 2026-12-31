@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Out of Office — 3D Retro Mac Desk",
+  "version": "1.0.0",
+  "description": "Interactive 3D retro desk with a classic Macintosh CRT OS, theme-matched Chrome Dino Runner, live desk calendar, rotatable lamp, and spinning globe on every new tab.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "out-of-office",
+  "version": "1.0.0",
+  "description": "1:1 interactive 3D Desk + Retro Macintosh CRT Desktop web app",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.188.0",
+    "vite": "^8.4.6"
+  }
+}
